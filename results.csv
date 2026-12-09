@@ -1,0 +1,7 @@
+Case,Pattern,Algorithm,Average Time(ms),Average Comparisons,Matches
+Existing,battle,Naive,298.406032999992,3262993.0,420
+Existing,battle,KMP,286.7887269999301,3258242.0,420
+Existing,battle,Boyer-Moore,166.65588366671122,667217.0,420
+Non-existing,zxqvjk,Naive,301.64720899983877,3229889.0,0
+Non-existing,zxqvjk,KMP,237.14448300006552,3229894.0,0
+Non-existing,zxqvjk,Boyer-Moore,126.8887009999465,544715.0,0

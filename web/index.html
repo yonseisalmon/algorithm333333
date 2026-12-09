@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>War and Peace 검색</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #202735;
+      background: #f3f5f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      padding: 18px max(20px, calc((100vw - 1400px) / 2));
+      background: #fff;
+      border-bottom: 1px solid #dce1e8;
+      box-shadow: 0 2px 8px #20273512;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: 1.25rem;
+    }
+
+    .license-notice {
+      max-width: 1100px;
+      margin: 0 0 14px;
+      color: #536174;
+      font-size: .82rem;
+      line-height: 1.45;
+    }
+
+    .license-notice a,
+    .download-link {
+      color: #2459a6;
+    }
+
+    form {
+      display: flex;
+      gap: 10px;
+      max-width: 1100px;
+    }
+
+    input,
+    select,
+    button {
+      min-height: 42px;
+      border: 1px solid #cbd2dc;
+      border-radius: 7px;
+      font: inherit;
+    }
+
+    input {
+      flex: 1;
+      min-width: 100px;
+      padding: 8px 12px;
+    }
+
+    select {
+      padding: 8px 10px;
+      background: #fff;
+    }
+
+    button {
+      padding: 8px 14px;
+      color: #fff;
+      background: #2459a6;
+      border-color: #2459a6;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: .45;
+      cursor: default;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 16px;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 16px 20px;
+    }
+
+    .panel {
+      min-width: 0;
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid #dce1e8;
+      border-radius: 9px;
+    }
+
+    .panel-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-bottom: 1px solid #e6e9ee;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    .muted,
+    #status {
+      color: #677386;
+      font-size: .88rem;
+    }
+
+    #book {
+      display: block;
+      width: 100%;
+      height: calc(100vh - 190px);
+      min-height: 420px;
+      padding: 16px;
+      resize: vertical;
+      border: 0;
+      outline: none;
+      color: #242a33;
+      background: #fff;
+      font: 14px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      white-space: pre;
+      overflow: auto;
+    }
+
+    #results {
+      max-height: calc(100vh - 310px);
+      min-height: 150px;
+      overflow: auto;
+    }
+
+    .result {
+      display: block;
+      width: 100%;
+      min-height: 0;
+      padding: 10px 14px;
+      color: #263345;
+      text-align: left;
+      background: #fff;
+      border: 0;
+      border-bottom: 1px solid #edf0f4;
+      border-radius: 0;
+    }
+
+    .result:hover {
+      background: #eef4fc;
+    }
+
+    #pagination {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px;
+      border-top: 1px solid #e6e9ee;
+    }
+
+    #pagination button {
+      min-height: 34px;
+      padding: 5px 10px;
+    }
+
+    #page-info {
+      color: #677386;
+      font-size: .85rem;
+    }
+
+    @media (max-width: 850px) {
+      header {
+        padding: 14px;
+      }
+
+      main {
+        grid-template-columns: 1fr;
+        padding: 12px;
+      }
+
+      #book {
+        height: 65vh;
+        min-height: 320px;
+      }
+
+      #results {
+        max-height: 32vh;
+      }
+    }
+
+    @media (max-width: 560px) {
+      form {
+        flex-wrap: wrap;
+      }
+
+      input {
+        flex-basis: 100%;
+      }
+
+      select {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>War and Peace 전문 검색</h1>
+    <p class="license-notice">
+      This eBook is for the use of anyone anywhere in the United States and most other parts of the world at no cost and with almost no restrictions whatsoever. You may copy it, give it away or re-use it under the terms of the
+      <a href="https://www.gutenberg.org/license" target="_blank" rel="noopener noreferrer">Project Gutenberg™ License</a>
+      included with this eBook or online at www.gutenberg.org. If you are not located in the United States, you will have to check the laws of your country before using this eBook.
+    </p>
+    <form id="search-form">
+      <input id="query" type="search" placeholder="찾을 문자열" aria-label="찾을 문자열" required>
+      <select id="algorithm" aria-label="검색 알고리즘">
+        <option value="Naive">단순 탐색 (Naive)</option>
+        <option value="KMP" selected>KMP</option>
+        <option value="Boyer-Moore">보이어-무어 (Boyer-Moore)</option>
+      </select>
+      <button id="search-button" type="submit" disabled>검색</button>
+    </form>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="book-heading">
+      <div class="panel-heading">
+        <h2 id="book-heading">전쟁과 평화 전문</h2>
+        <div>
+          <a class="download-link" href="/api/text" download="war_and_peace.txt">원문 TXT 다운로드</a>
+          <span class="muted"> · 검색은 대소문자를 구분합니다.</span>
+        </div>
+      </div>
+      <textarea id="book" readonly wrap="off" spellcheck="false" aria-label="전쟁과 평화 전문">전문을 불러오는 중...</textarea>
+    </section>
+
+    <aside class="panel" aria-labelledby="results-heading">
+      <div class="panel-heading">
+        <h2 id="results-heading">검색 결과</h2>
+        <span id="status" role="status">검색어를 입력하세요.</span>
+      </div>
+      <div id="results" aria-live="polite"></div>
+      <div id="pagination">
+        <button id="previous" type="button" disabled>이전</button>
+        <span id="page-info">-</span>
+        <button id="next" type="button" disabled>다음</button>
+      </div>
+    </aside>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
