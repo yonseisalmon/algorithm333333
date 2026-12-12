@@ -1,0 +1,3 @@
+﻿experiment,condition,pattern,pattern_length,text_length,algorithm,trial,execution_time_ms,character_comparisons,matches,mean_execution_time_ms,execution_time_stddev_ms,min_execution_time_ms,max_execution_time_ms,mean_character_comparisons,character_comparisons_stddev,min_character_comparisons,max_character_comparisons,occurrences_in_source,pattern_length_group,result_type,source_corpus,source_occurrences,movement_distance,movement_count,movement_ratio,pattern_shifts,mean_movement_distance,bad_character_larger,good_suffix_larger,equal_rule_shifts,bad_character_larger_ratio,good_suffix_larger_ratio,equal_rule_shifts_ratio
+6,Existing,battle,6,3227614,,,,,,,,,,,,,,,,,,,,,,,,1526829,193641,57177,,,
+6,Non-existing,zxqvjk,6,3227614,,,,,,,,,,,,,,,,,,,,,,,,1614207,9414,1110,,,

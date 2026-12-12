@@ -11,7 +11,7 @@ PAGE_SIZE = 50
 WEB_DIRECTORY = Path(__file__).resolve().parent / "web"
 
 
-def create_server(text, algorithms, host="127.0.0.1", port=8000):
+def create_server(text, algorithms, host="0.0.0.0", port=8000):
     line_starts = [0]
     line_starts.extend(
         index + 1
@@ -135,10 +135,11 @@ def create_server(text, algorithms, host="127.0.0.1", port=8000):
     return ThreadingHTTPServer((host, port), SearchRequestHandler)
 
 
-def serve_web_app(text, algorithms, host="127.0.0.1", port=8000):
+def serve_web_app(text, algorithms, host="0.0.0.0", port=8000):
     with create_server(text, algorithms, host, port) as server:
         address, selected_port = server.server_address[:2]
-        url = f"http://{address}:{selected_port}/"
+        browser_address = "127.0.0.1" if address in ("0.0.0.0", "::") else address
+        url = f"http://{browser_address}:{selected_port}/"
         print(f"브라우저 검색 페이지: {url}")
 
         try:

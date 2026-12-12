@@ -1,0 +1,241 @@
+﻿experiment,condition,pattern,pattern_length,text_length,algorithm,trial,execution_time_ms,character_comparisons,matches,mean_execution_time_ms,execution_time_stddev_ms,min_execution_time_ms,max_execution_time_ms,mean_character_comparisons,character_comparisons_stddev,min_character_comparisons,max_character_comparisons,occurrences_in_source,pattern_length_group,result_type,source_corpus,source_occurrences,movement_distance,movement_count,movement_ratio,pattern_shifts,mean_movement_distance,bad_character_larger,good_suffix_larger,equal_rule_shifts,bad_character_larger_ratio,good_suffix_larger_ratio,equal_rule_shifts_ratio
+2,length_1_pattern_1, ,1,3227614,Naive,average,,,517181,349.90778333334066,26.05869179947198,323.26450899995507,375.339638000014,3227614,0.0,3227614,3227614,517181,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,KMP,average,,,517181,298.589664333349,12.32523672774025,284.5974850001767,307.83867399986775,3227614,0.0,3227614,3227614,517181,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,Boyer-Moore,average,,,517181,1061.8259166665969,85.00085116626042,1004.7961519999262,1159.5206309998503,3227614,0.0,3227614,3227614,517181,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Naive,average,,,59515,305.97023866668377,3.463211131809192,302.99061799996707,309.7698599999603,3227614,0.0,3227614,3227614,59515,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,KMP,average,,,59515,245.82988699997563,7.959995063540153,236.68591599994215,251.20956499995373,3227614,0.0,3227614,3227614,59515,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Boyer-Moore,average,,,59515,1157.1830486665629,61.35653949137505,1101.2376039998344,1222.8015589998904,3227614,0.0,3227614,3227614,59515,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Naive,average,,,311358,329.72841099990546,13.937505249275631,314.3897929999184,341.61662399992565,3227614,0.0,3227614,3227614,311358,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,KMP,average,,,311358,261.2585519999963,8.20015947860364,254.8162789998969,270.4893019999872,3227614,0.0,3227614,3227614,311358,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Boyer-Moore,average,,,311358,1074.4487730000099,5.723454722706591,1067.8852979999647,1078.40023499989,3227614,0.0,3227614,3227614,311358,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Naive,average,,,180579,317.16500133332676,11.314379896009005,304.69630099992173,326.77778700008275,3227614,0.0,3227614,3227614,180579,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,KMP,average,,,180579,322.78156733324676,84.89873700865917,271.30853099993146,420.7724309999321,3227614,0.0,3227614,3227614,180579,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Boyer-Moore,average,,,180579,1171.8137636666295,148.86299077276738,1073.0305130000488,1343.031461999999,3227614,0.0,3227614,3227614,180579,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Naive,average,,,159904,334.5629483333899,11.96955942465995,321.6861450000579,345.350063000069,3227614,0.0,3227614,3227614,159904,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,KMP,average,,,159904,260.5013486666697,13.509404292231327,251.55612200001087,276.041535999866,3227614,0.0,3227614,3227614,159904,1,pattern_average,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Boyer-Moore,average,,,159904,1212.4513679999989,131.11851562996748,1136.4928689999942,1363.8536969999677,3227614,0.0,3227614,3227614,159904,1,pattern_average,,,,,,,,,,,,,
+2,length_1_five_pattern_average,  | c | e | n | s,1,3227614,Naive,average,,,,327.4668765333293,13.348669500245151,302.99061799996707,375.339638000014,3227614,0.0,3227614,3227614,per pattern in trials CSV,1,five_pattern_average,,,,,,,,,,,,,
+2,length_1_five_pattern_average,  | c | e | n | s,1,3227614,KMP,average,,,,277.79220386664747,25.378706514154906,236.68591599994215,420.7724309999321,3227614,0.0,3227614,3227614,per pattern in trials CSV,1,five_pattern_average,,,,,,,,,,,,,
+2,length_1_five_pattern_average,  | c | e | n | s,1,3227614,Boyer-Moore,average,,,,1135.5445739999595,86.41247035661539,1004.7961519999262,1363.8536969999677,3227614,0.0,3227614,3227614,per pattern in trials CSV,1,five_pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Naive,average,,,10413,317.6142456666942,6.818569411696675,309.810625999944,322.4218860000292,3415935,0.0,3415935,3415935,10413,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,KMP,average,,,10413,262.55695533329043,12.108348646464599,249.19538499989358,272.80333099997733,3380248,0.0,3380248,3380248,10413,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Boyer-Moore,average,,,10413,390.91328200000436,15.156433351716975,381.45709800005534,408.3949189998748,1210288,0.0,1210288,1210288,10413,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Naive,average,,,290,340.7282870000472,22.831068205655544,317.0303840001907,362.5804739999694,3427141,0.0,3427141,3427141,290,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,KMP,average,,,290,287.8666766666811,23.626425826532248,266.2750560000404,313.1040739999662,3415795,0.0,3415795,3415795,290,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Boyer-Moore,average,,,290,391.1702146666964,4.905630003560001,386.6595189999771,396.3929559999997,1123274,0.0,1123274,1123274,290,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Naive,average,,,3220,308.13775099985224,7.418410981801352,301.3401859998339,316.05069499983074,3435221,0.0,3435221,3435221,3220,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,KMP,average,,,3220,265.75308866661845,31.19733413497163,229.93488499992054,286.98873099983757,3384298,0.0,3384298,3384298,3220,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Boyer-Moore,average,,,3220,435.5118203332798,20.287762846304464,412.39100799998596,450.3378580000117,1318399,0.0,1318399,1318399,3220,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Naive,average,,,157,312.50530566664264,20.044553507569915,299.7464090001358,335.6087499998921,3387691,0.0,3387691,3387691,157,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,KMP,average,,,157,271.5165646667022,30.145885377354187,249.24089000001004,305.8194650000132,3387361,0.0,3387361,3387361,157,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Boyer-Moore,average,,,157,392.8398590001052,17.797126225462712,376.10774400013725,411.53862900000604,1273439,0.0,1273439,1273439,157,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Naive,average,,,645,386.8625103333064,19.472526836189193,372.2471549999682,408.96791899990603,3237396,0.0,3237396,3237396,645,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,KMP,average,,,645,362.32054700000543,42.9414584235571,322.2149420000733,407.62457099981475,3235972,0.0,3235972,3235972,645,3,pattern_average,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Boyer-Moore,average,,,645,420.3115020000799,50.51665307515562,369.8666840000442,470.89968500017676,1138059,0.0,1138059,1138059,645,3,pattern_average,,,,,,,,,,,,,
+2,length_3_five_pattern_average,his | om. | s h | s;  | “Th,3,3227614,Naive,average,,,,333.1696199333085,15.317025788582535,299.7464090001358,408.96791899990603,3380676.8,0.0,3237396,3435221,per pattern in trials CSV,3,five_pattern_average,,,,,,,,,,,,,
+2,length_3_five_pattern_average,his | om. | s h | s;  | “Th,3,3227614,KMP,average,,,,290.0027664666595,28.003890481775954,229.93488499992054,407.62457099981475,3360734.8,0.0,3235972,3415795,per pattern in trials CSV,3,five_pattern_average,,,,,,,,,,,,,
+2,length_3_five_pattern_average,his | om. | s h | s;  | “Th,3,3227614,Boyer-Moore,average,,,,406.1493356000331,21.732721100439953,369.8666840000442,470.89968500017676,1212691.8,0.0,1123274,1318399,per pattern in trials CSV,3,five_pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Naive,average,,,8,326.8931120000313,8.95318157482328,320.1824959999158,337.0590870001706,3551369,0.0,3551369,3551369,8,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,KMP,average,,,8,251.16014333336048,3.6660083418801723,247.24472600018998,254.51131799991344,3538964,0.0,3538964,3538964,8,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Boyer-Moore,average,,,8,212.73535099999208,1.5450600665835514,211.0376630000701,214.05917099991711,659889,0.0,659889,659889,8,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Naive,average,,,174,334.9888226666735,25.74238541260052,314.6769399997993,363.93947000010485,3404087,0.0,3404087,3404087,174,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,KMP,average,,,174,267.9403436666992,5.8963386710593255,263.6736500001007,274.668611999914,3390487,0.0,3390487,3390487,174,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Boyer-Moore,average,,,174,231.25720266671124,16.043047842874643,220.28503299998192,249.6695400000135,753513,0.0,753513,753513,174,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Naive,average,,,134,321.7215383333496,11.97702669247891,310.46231300001637,334.3061170000965,3401264,0.0,3401264,3401264,134,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,KMP,average,,,134,262.2102550000515,5.16705957206308,257.6426830000855,267.8184159999546,3391787,0.0,3391787,3391787,134,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Boyer-Moore,average,,,134,229.8356356667076,43.47323333184168,201.80378600002769,279.9151649999203,627903,0.0,627903,627903,134,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Naive,average,,,35,348.8229979999839,43.30871988863448,317.38636499994755,398.2228939999004,3443306,0.0,3443306,3443306,35,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,KMP,average,,,35,278.3532400000392,43.89205856217869,248.83522500022082,328.791764000016,3416050,0.0,3416050,3416050,35,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Boyer-Moore,average,,,35,224.95390433330917,16.4929958560619,213.96322400005374,243.9185659998202,666456,0.0,666456,666456,35,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Naive,average,,,1194,313.6152883334186,10.654024675256961,306.33545000000595,325.84364200010896,3444795,0.0,3444795,3444795,1194,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,KMP,average,,,1194,256.65729966658546,8.562832201676851,248.44479399985175,265.5320070000471,3386324,0.0,3386324,3386324,1194,6,pattern_average,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Boyer-Moore,average,,,1194,255.28685266658613,28.02457576342343,236.66730299987648,287.517385000001,880798,0.0,880798,880798,1194,6,pattern_average,,,,,,,,,,,,,
+2,length_6_five_pattern_average,"e, aga | h was  | icular | o help | s the ",6,3227614,Naive,average,,,,329.2083518666914,20.12706764875883,306.33545000000595,398.2228939999004,3448964.2,0.0,3401264,3551369,per pattern in trials CSV,6,five_pattern_average,,,,,,,,,,,,,
+2,length_6_five_pattern_average,"e, aga | h was  | icular | o help | s the ",6,3227614,KMP,average,,,,263.2642563333472,13.436859469771624,247.24472600018998,328.791764000016,3424722.4,0.0,3386324,3538964,per pattern in trials CSV,6,five_pattern_average,,,,,,,,,,,,,
+2,length_6_five_pattern_average,"e, aga | h was  | icular | o help | s the ",6,3227614,Boyer-Moore,average,,,,230.81378926666125,21.11578257215704,201.80378600002769,287.517385000001,717711.8,0.0,627903,880798,per pattern in trials CSV,6,five_pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Naive,average,,,80,356.1084173333408,16.451533816383762,341.0022079999635,373.63673100003325,3871808,0.0,3871808,3871808,80,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,KMP,average,,,80,327.05906199998935,67.97266412093202,267.5422190000063,401.1299209998924,3741549,0.0,3741549,3741549,80,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Boyer-Moore,average,,,80,130.75965233330558,4.249263118864163,125.94071400008033,133.9688789998945,426382,0.0,426382,426382,80,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Naive,average,,,1,325.75128433328854,1.5781663405159392,324.3246579997958,327.44651500001964,3437439,0.0,3437439,3437439,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,KMP,average,,,1,287.41594933338394,20.912173647799538,268.8213179999366,310.0548830000207,3423770,0.0,3423770,3423770,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Boyer-Moore,average,,,1,131.44209000006413,12.764892984233578,123.67028600010599,146.17427200005295,372836,0.0,372836,372836,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Naive,average,,,4,330.72995733330873,15.150192904408472,317.73864499996307,347.3719280000296,3512069,0.0,3512069,3512069,4,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,KMP,average,,,4,258.8263846666905,5.651211696158177,255.44681200017294,265.35042999989855,3423747,0.0,3423747,3423747,4,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Boyer-Moore,average,,,4,172.6991646666344,64.65469044170032,134.13437799999883,247.34216599995307,453906,0.0,453906,453906,4,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Naive,average,,,1,327.34568566669014,15.44451532017936,309.99215500014543,339.5825469999636,3477834,0.0,3477834,3477834,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,KMP,average,,,1,269.8422846666138,35.21103708113899,241.88398899991626,309.3863970000257,3408191,0.0,3408191,3408191,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Boyer-Moore,average,,,1,142.57915799991375,11.617480601675389,135.4001109998535,155.98253999996814,401110,0.0,401110,401110,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Naive,average,,,1,314.43496533339993,16.4296130932963,302.40475499999775,333.1539170001179,3440402,0.0,3440402,3440402,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,KMP,average,,,1,245.71325566663896,16.779440189728835,235.018072999992,265.05225200003224,3387517,0.0,3387517,3387517,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Boyer-Moore,average,,,1,129.7719590000573,1.0052224695488847,128.61615900010293,130.44241700004022,458763,0.0,458763,458763,1,12,pattern_average,,,,,,,,,,,,,
+2,length_12_five_pattern_average," and that th | alèche, look | and came to  | nd the clink | s taught the",12,3227614,Naive,average,,,,330.8740620000056,13.010804294956767,302.40475499999775,373.63673100003325,3547910.4,0.0,3437439,3871808,per pattern in trials CSV,12,five_pattern_average,,,,,,,,,,,,,
+2,length_12_five_pattern_average," and that th | alèche, look | and came to  | nd the clink | s taught the",12,3227614,KMP,average,,,,277.7713872666633,29.305305347151513,235.018072999992,401.1299209998924,3476954.8,0.0,3387517,3741549,per pattern in trials CSV,12,five_pattern_average,,,,,,,,,,,,,
+2,length_12_five_pattern_average," and that th | alèche, look | and came to  | nd the clink | s taught the",12,3227614,Boyer-Moore,average,,,,141.45040479999503,18.85830992320447,123.67028600010599,247.34216599995307,422599.4,0.0,372836,458763,per pattern in trials CSV,12,five_pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Naive,average,,,1,314.8956140000034,17.868701633449778,297.52738900015174,333.2259209998938,3298396,0.0,3298396,3298396,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,KMP,average,,,1,238.3504959999906,14.720274903771697,222.84974999979568,252.14087300014398,3293651,0.0,3293651,3293651,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Boyer-Moore,average,,,1,89.60430466671217,2.8362286211366583,86.39288800009126,91.76615599994875,283539,0.0,283539,283539,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Naive,average,,,1,311.13359966669424,15.349424112250734,294.54814800010354,324.83898800001043,3295238,0.0,3295238,3295238,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,KMP,average,,,1,244.12210166663803,2.373041000143992,241.9868099998439,246.67693300011706,3293653,0.0,3293653,3293653,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Boyer-Moore,average,,,1,88.19294300004306,2.856859863208442,85.39981300009458,91.10953000003974,272121,0.0,272121,272121,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Naive,average,,,1,304.3610813333544,18.29262387208456,291.5977910001857,325.318181999819,3349834,0.0,3349834,3349834,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,KMP,average,,,1,322.5483259999085,113.8758258600905,256.75258100000065,454.0407909998976,3343894,0.0,3343894,3343894,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Boyer-Moore,average,,,1,87.0695796666799,2.397977861181228,84.53448800014485,89.30163599984553,273819,0.0,273819,273819,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Naive,average,,,1,327.45487066661855,6.961760836183922,319.42759699995804,331.8403569999191,3450826,0.0,3450826,3450826,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,KMP,average,,,1,265.0918536667177,34.24455729526119,243.89427100004468,304.5988890000899,3415914,0.0,3415914,3415914,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Boyer-Moore,average,,,1,99.14598733325874,27.430387261513356,82.32021399999212,130.79884299986588,251960,0.0,251960,251960,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Naive,average,,,1,308.55620266667455,17.323722872199717,294.89101900003334,328.04021500010094,3402513,0.0,3402513,3402513,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,KMP,average,,,1,253.89924833333075,7.817610030776764,245.0135300000511,259.719799000095,3373005,0.0,3373005,3373005,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Boyer-Moore,average,,,1,90.89853000007982,13.906888923049925,82.4305200001163,106.94867500001237,278844,0.0,278844,278844,1,24,pattern_average,,,,,,,,,,,,,
+2,length_24_five_pattern_average,"
+his captain.
+
+“Now then | 
+ignorance, or evil inte | do you belong to?” he as | one another and neighed, | r thousand. Oh yes, let ",24,3227614,Naive,average,,,,313.280273666669,15.159246665233743,291.5977910001857,333.2259209998938,3359361.4,0.0,3295238,3450826,per pattern in trials CSV,24,five_pattern_average,,,,,,,,,,,,,
+2,length_24_five_pattern_average,"
+his captain.
+
+“Now then | 
+ignorance, or evil inte | do you belong to?” he as | one another and neighed, | r thousand. Oh yes, let ",24,3227614,KMP,average,,,,264.8024051333171,34.60626181800883,222.84974999979568,454.0407909998976,3344023.4,0.0,3293651,3415914,per pattern in trials CSV,24,five_pattern_average,,,,,,,,,,,,,
+2,length_24_five_pattern_average,"
+his captain.
+
+“Now then | 
+ignorance, or evil inte | do you belong to?” he as | one another and neighed, | r thousand. Oh yes, let ",24,3227614,Boyer-Moore,average,,,,90.98226893335473,9.885668506017922,82.32021399999212,130.79884299986588,272056.6,0.0,251960,283539,per pattern in trials CSV,24,five_pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Naive,average,,,1,320.05595333331866,18.02798322401691,300.42331300001024,335.86624999998094,3442169,0.0,3442169,3442169,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,KMP,average,,,1,259.9289663332911,13.597700550383479,248.97131500006253,275.1466249999339,3423769,0.0,3423769,3423769,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Boyer-Moore,average,,,1,59.081875666682514,0.717500752098034,58.30763400012984,59.72437800005537,186538,0.0,186538,186538,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Naive,average,,,1,337.421567333422,8.652331094252359,331.2671460000729,347.31458000010207,3428819,0.0,3428819,3428819,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,KMP,average,,,1,274.13254500008105,13.145515280679573,266.3460880000912,289.3099610000718,3423767,0.0,3423767,3423767,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Boyer-Moore,average,,,1,52.25285633340112,0.5209686825622797,51.742611000008765,52.783924000095794,163202,0.0,163202,163202,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Naive,average,,,1,293.179162666623,8.60984069940953,285.47536299993226,302.4733009999636,3352183,0.0,3352183,3352183,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,KMP,average,,,1,255.2819796666578,20.019942971228154,239.33861700015768,277.7503849999903,3343893,0.0,3343893,3343893,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Boyer-Moore,average,,,1,66.80744300001606,4.121111718961148,63.23140499989677,71.31438200008233,195631,0.0,195631,195631,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Naive,average,,,1,370.9230756667239,72.1100720883196,321.7878319999272,453.7071760000799,3462451,0.0,3462451,3462451,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,KMP,average,,,1,243.60854433325585,7.519912789555139,235.0124339998274,248.96926299993538,3408189,0.0,3408189,3408189,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Boyer-Moore,average,,,1,57.39248266672803,1.034511034646169,56.77899100010109,58.58688500006792,171958,0.0,171958,171958,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Naive,average,,,1,308.3489423332442,17.719881874927882,293.17035700000815,327.8210849998686,3445537,0.0,3445537,3445537,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,KMP,average,,,1,259.3089693333089,11.02197705378155,251.85510899996189,271.96976499999437,3416082,0.0,3416082,3416082,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Boyer-Moore,average,,,1,66.04258166657928,2.6840811160487386,63.711530999853494,68.97698899979332,216152,0.0,216152,216152,1,48,pattern_average,,,,,,,,,,,,,
+2,length_48_five_pattern_average,"ars, told them to follow him, and trotted downhi | avior of Russia.
+
+There is no one in Russian lit | d, took him, as a regimental commander, close up | n the old man drew near.
+
+“That’s it. Come on!.. | ount’s customary carelessness nothing was ready ",48,3227614,Naive,average,,,,325.98574026666637,25.024021796185256,285.47536299993226,453.7071760000799,3426231.8,0.0,3352183,3462451,per pattern in trials CSV,48,five_pattern_average,,,,,,,,,,,,,
+2,length_48_five_pattern_average,"ars, told them to follow him, and trotted downhi | avior of Russia.
+
+There is no one in Russian lit | d, took him, as a regimental commander, close up | n the old man drew near.
+
+“That’s it. Come on!.. | ount’s customary carelessness nothing was ready ",48,3227614,KMP,average,,,,258.4522009333189,13.06100972912558,235.0124339998274,289.3099610000718,3403140,0.0,3343893,3423769,per pattern in trials CSV,48,five_pattern_average,,,,,,,,,,,,,
+2,length_48_five_pattern_average,"ars, told them to follow him, and trotted downhi | avior of Russia.
+
+There is no one in Russian lit | d, took him, as a regimental commander, close up | n the old man drew near.
+
+“That’s it. Come on!.. | ount’s customary carelessness nothing was ready ",48,3227614,Boyer-Moore,average,,,,60.3154478666814,1.8156346608632739,51.742611000008765,71.31438200008233,186696.2,0.0,163202,216152,per pattern in trials CSV,48,five_pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Naive,average,,,1,342.8746990000491,13.053904884695717,334.5055110000885,357.9161780000959,3804721,0.0,3804721,3804721,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,KMP,average,,,1,299.34217366674903,20.639300251817005,275.5558490000567,312.51548600016577,3744775,0.0,3744775,3744775,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Boyer-Moore,average,,,1,39.54536966671185,1.4886324606385801,38.5414889999538,41.25569500001802,126765,0.0,126765,126765,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Naive,average,,,1,347.9775209999995,14.987681612991485,337.79628299998876,365.1878509999733,3806375,0.0,3806375,3806375,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,KMP,average,,,1,271.3781470000261,16.189423525172607,257.6042509999752,289.21074599998065,3743269,0.0,3743269,3743269,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Boyer-Moore,average,,,1,38.54473166666139,0.05288220955038194,38.49776800007021,38.60201199995572,134818,0.0,134818,134818,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Naive,average,,,1,322.372226333376,26.32573316156329,292.2631219998948,341.04970600014894,3434086,0.0,3434086,3434086,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,KMP,average,,,1,263.81150066678555,24.529022186582147,245.71679500013488,291.72970800004805,3416078,0.0,3416078,3416078,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Boyer-Moore,average,,,1,47.34298499996233,3.8553387857104084,44.913013000041246,51.78830599993489,149527,0.0,149527,149527,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Naive,average,,,1,365.8609846665968,108.09070134484165,303.0376049998722,490.67244399998344,3432265,0.0,3432265,3432265,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,KMP,average,,,1,258.72751099996094,5.674043882559325,252.18158899997434,262.2412059999988,3416078,0.0,3416078,3416078,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Boyer-Moore,average,,,1,36.95926633334542,0.0988360716523529,36.84545400005845,37.023496000074374,117336,0.0,117336,117336,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Naive,average,,,1,319.4730249999793,23.57269093671953,305.1592030001302,346.6800639998837,3563761,0.0,3563761,3563761,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,KMP,average,,,1,252.53163233325418,14.504923281805423,240.88930299990352,268.78040099995815,3447185,0.0,3447185,3447185,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Boyer-Moore,average,,,1,45.264087333331794,0.35744582429267135,45.03235499987568,45.675745000153256,162197,0.0,162197,162197,1,96,pattern_average,,,,,,,,,,,,,
+2,length_96_five_pattern_average," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an |  of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not  | of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house | oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou | their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Naive,average,,,,339.71169120000013,37.206142388162334,292.2631219998948,490.67244399998344,3608241.6,0.0,3432265,3806375,per pattern in trials CSV,96,five_pattern_average,,,,,,,,,,,,,
+2,length_96_five_pattern_average," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an |  of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not  | of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house | oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou | their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,KMP,average,,,,269.15819293335517,16.307342625587303,240.88930299990352,312.51548600016577,3553477,0.0,3416078,3744775,per pattern in trials CSV,96,five_pattern_average,,,,,,,,,,,,,
+2,length_96_five_pattern_average," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an |  of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not  | of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house | oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou | their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Boyer-Moore,average,,,,41.531288000002554,1.170627070368879,36.84545400005845,51.78830599993489,138128.6,0.0,117336,162197,per pattern in trials CSV,96,five_pattern_average,,,,,,,,,,,,,

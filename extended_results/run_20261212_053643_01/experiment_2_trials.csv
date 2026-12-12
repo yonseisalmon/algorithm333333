@@ -1,0 +1,487 @@
+﻿experiment,condition,pattern,pattern_length,text_length,algorithm,trial,execution_time_ms,character_comparisons,matches,mean_execution_time_ms,execution_time_stddev_ms,min_execution_time_ms,max_execution_time_ms,mean_character_comparisons,character_comparisons_stddev,min_character_comparisons,max_character_comparisons,occurrences_in_source,pattern_length_group,result_type,source_corpus,source_occurrences,movement_distance,movement_count,movement_ratio,pattern_shifts,mean_movement_distance,bad_character_larger,good_suffix_larger,equal_rule_shifts,bad_character_larger_ratio,good_suffix_larger_ratio,equal_rule_shifts_ratio
+2,length_1_pattern_1, ,1,3227614,Boyer-Moore,1,1159.5206309998503,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,Naive,1,375.339638000014,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,KMP,1,284.5974850001767,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,Naive,2,351.11920300005295,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,KMP,2,303.33283400000255,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,Boyer-Moore,2,1021.1609670000144,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,Boyer-Moore,3,1004.7961519999262,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,Naive,3,323.26450899995507,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_1, ,1,3227614,KMP,3,307.83867399986775,3227614,517181,,,,,,,,,517181,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Naive,1,302.99061799996707,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Boyer-Moore,1,1101.2376039998344,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,KMP,1,249.59418000003097,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Naive,2,305.15023800012386,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Boyer-Moore,2,1147.5099829999635,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,KMP,2,236.68591599994215,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,KMP,3,251.20956499995373,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Naive,3,309.7698599999603,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_2,c,1,3227614,Boyer-Moore,3,1222.8015589998904,3227614,59515,,,,,,,,,59515,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,KMP,1,270.4893019999872,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Naive,1,341.61662399992565,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Boyer-Moore,1,1078.40023499989,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Naive,2,333.1788159998723,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Boyer-Moore,2,1077.0607860001746,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,KMP,2,258.47007500010477,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,KMP,3,254.8162789998969,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Boyer-Moore,3,1067.8852979999647,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_3,e,1,3227614,Naive,3,314.3897929999184,3227614,311358,,,,,,,,,311358,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Boyer-Moore,1,1099.3793159998404,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Naive,1,304.69630099992173,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,KMP,1,276.26373999987663,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,KMP,2,420.7724309999321,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Boyer-Moore,2,1073.0305130000488,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Naive,2,326.77778700008275,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,KMP,3,271.30853099993146,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Naive,3,320.02091599997584,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_4,n,1,3227614,Boyer-Moore,3,1343.031461999999,3227614,180579,,,,,,,,,180579,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Naive,1,321.6861450000579,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Boyer-Moore,1,1137.0075380000344,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,KMP,1,251.55612200001087,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,KMP,2,253.9063880001322,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Naive,2,345.350063000069,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Boyer-Moore,2,1136.4928689999942,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Boyer-Moore,3,1363.8536969999677,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,KMP,3,276.041535999866,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_1_pattern_5,s,1,3227614,Naive,3,336.6526370000429,3227614,159904,,,,,,,,,159904,1,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,KMP,1,272.80333099997733,3380248,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Boyer-Moore,1,382.887829000083,1210288,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Naive,1,309.810625999944,3415935,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,KMP,2,249.19538499989358,3380248,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Boyer-Moore,2,381.45709800005534,1210288,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Naive,2,320.6102250001095,3415935,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Boyer-Moore,3,408.3949189998748,1210288,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,KMP,3,265.67215000000033,3380248,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_1,his,3,3227614,Naive,3,322.4218860000292,3415935,10413,,,,,,,,,10413,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Naive,1,342.57400299998153,3427141,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Boyer-Moore,1,386.6595189999771,1123274,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,KMP,1,313.1040739999662,3415795,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Naive,2,362.5804739999694,3427141,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,KMP,2,284.22090000003664,3415795,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Boyer-Moore,2,390.4581690001123,1123274,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Boyer-Moore,3,396.3929559999997,1123274,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,KMP,3,266.2750560000404,3415795,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_2,om.,3,3227614,Naive,3,317.0303840001907,3427141,290,,,,,,,,,290,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Naive,1,307.02237199989213,3435221,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,KMP,1,229.93488499992054,3384298,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Boyer-Moore,1,443.80659499984176,1318399,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Boyer-Moore,2,412.39100799998596,1318399,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Naive,2,316.05069499983074,3435221,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,KMP,2,280.3356500000973,3384298,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Naive,3,301.3401859998339,3435221,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,Boyer-Moore,3,450.3378580000117,1318399,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_3,s h,3,3227614,KMP,3,286.98873099983757,3384298,3220,,,,,,,,,3220,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Boyer-Moore,1,376.10774400013725,1273439,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Naive,1,335.6087499998921,3387691,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,KMP,1,259.4893390000834,3387361,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,KMP,2,305.8194650000132,3387361,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Naive,2,302.16075799989994,3387691,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Boyer-Moore,2,390.87320400017234,1273439,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Boyer-Moore,3,411.53862900000604,1273439,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,Naive,3,299.7464090001358,3387691,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_4,s; ,3,3227614,KMP,3,249.24089000001004,3387361,157,,,,,,,,,157,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,KMP,1,322.2149420000733,3235972,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Naive,1,372.2471549999682,3237396,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Boyer-Moore,1,369.8666840000442,1138059,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Naive,2,379.37245700004496,3237396,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,KMP,2,357.1221280001282,3235972,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Boyer-Moore,2,470.89968500017676,1138059,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,KMP,3,407.62457099981475,3235972,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Boyer-Moore,3,420.16813700001876,1138059,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_3_pattern_5,“Th,3,3227614,Naive,3,408.96791899990603,3237396,645,,,,,,,,,645,3,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Boyer-Moore,1,211.0376630000701,659889,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Naive,1,337.0590870001706,3551369,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,KMP,1,251.72438599997804,3538964,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,KMP,2,247.24472600018998,3538964,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Boyer-Moore,2,214.05917099991711,659889,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Naive,2,320.1824959999158,3551369,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,KMP,3,254.51131799991344,3538964,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Boyer-Moore,3,213.10921899998903,659889,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_1,"e, aga",6,3227614,Naive,3,323.43775300000743,3551369,8,,,,,,,,,8,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,KMP,1,265.47876900008305,3390487,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Naive,1,326.3500580001164,3404087,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Boyer-Moore,1,220.28503299998192,753513,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Naive,2,314.6769399997993,3404087,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,KMP,2,263.6736500001007,3390487,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Boyer-Moore,2,223.81703500013828,753513,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Boyer-Moore,3,249.6695400000135,753513,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,Naive,3,363.93947000010485,3404087,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_2,h was ,6,3227614,KMP,3,274.668611999914,3390487,174,,,,,,,,,174,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Boyer-Moore,1,279.9151649999203,627903,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Naive,1,310.46231300001637,3401264,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,KMP,1,261.1696660001144,3391787,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Boyer-Moore,2,201.80378600002769,627903,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,KMP,2,267.8184159999546,3391787,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Naive,2,320.39618499993594,3401264,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Boyer-Moore,3,207.78795600017474,627903,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,KMP,3,257.6426830000855,3391787,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_3,icular,6,3227614,Naive,3,334.3061170000965,3401264,134,,,,,,,,,134,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,KMP,1,248.83522500022082,3416050,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Naive,1,317.38636499994755,3443306,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Boyer-Moore,1,213.96322400005374,666456,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Boyer-Moore,2,216.97992300005353,666456,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,KMP,2,257.43273099988073,3416050,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Naive,2,330.8597350001037,3443306,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,KMP,3,328.791764000016,3416050,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Naive,3,398.2228939999004,3443306,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_4,o help,6,3227614,Boyer-Moore,3,243.9185659998202,666456,35,,,,,,,,,35,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Boyer-Moore,1,287.517385000001,880798,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,KMP,1,265.5320070000471,3386324,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Naive,1,306.33545000000595,3444795,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,KMP,2,248.44479399985175,3386324,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Boyer-Moore,2,241.6758699998809,880798,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Naive,2,308.6667730001409,3444795,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,KMP,3,255.99509799985753,3386324,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Naive,3,325.84364200010896,3444795,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_6_pattern_5,s the ,6,3227614,Boyer-Moore,3,236.66730299987648,880798,1194,,,,,,,,,1194,6,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,KMP,1,267.5422190000063,3741549,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Boyer-Moore,1,132.36936399994192,426382,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Naive,1,341.0022079999635,3871808,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Naive,2,353.6863130000256,3871808,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Boyer-Moore,2,125.94071400008033,426382,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,KMP,2,312.50504600006934,3741549,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,KMP,3,401.1299209998924,3741549,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Naive,3,373.63673100003325,3871808,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_1, and that th,12,3227614,Boyer-Moore,3,133.9688789998945,426382,80,,,,,,,,,80,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Boyer-Moore,1,123.67028600010599,372836,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,KMP,1,310.0548830000207,3423770,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Naive,1,327.44651500001964,3437439,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,KMP,2,268.8213179999366,3423770,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Boyer-Moore,2,146.17427200005295,372836,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Naive,2,324.3246579997958,3437439,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,KMP,3,283.37164700019457,3423770,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Boyer-Moore,3,124.48171200003344,372836,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_2,"alèche, look",12,3227614,Naive,3,325.4826800000501,3437439,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Boyer-Moore,1,136.62094999995134,453906,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Naive,1,327.0792989999336,3512069,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,KMP,1,265.35042999989855,3423747,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Naive,2,317.73864499996307,3512069,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Boyer-Moore,2,134.13437799999883,453906,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,KMP,2,255.44681200017294,3423747,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Naive,3,347.3719280000296,3512069,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,KMP,3,255.681912,3423747,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_3,and came to ,12,3227614,Boyer-Moore,3,247.34216599995307,453906,4,,,,,,,,,4,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Naive,1,339.5825469999636,3477834,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,KMP,1,241.88398899991626,3408191,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Boyer-Moore,1,155.98253999996814,401110,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,KMP,2,258.25646799989954,3408191,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Boyer-Moore,2,136.35482299991963,401110,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Naive,2,332.46235499996146,3477834,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,KMP,3,309.3863970000257,3408191,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Boyer-Moore,3,135.4001109998535,401110,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_4,nd the clink,12,3227614,Naive,3,309.99215500014543,3477834,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Boyer-Moore,1,130.44241700004022,458763,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Naive,1,307.7462240000841,3440402,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,KMP,1,265.05225200003224,3387517,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Boyer-Moore,2,130.25730100002875,458763,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Naive,2,302.40475499999775,3440402,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,KMP,2,237.06944199989266,3387517,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Boyer-Moore,3,128.61615900010293,458763,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,Naive,3,333.1539170001179,3440402,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_12_pattern_5,s taught the,12,3227614,KMP,3,235.018072999992,3387517,1,,,,,,,,,1,12,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Boyer-Moore,1,86.39288800009126,283539,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,KMP,1,222.84974999979568,3293651,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Naive,1,297.52738900015174,3298396,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Boyer-Moore,2,90.6538700000965,283539,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Naive,2,333.2259209998938,3298396,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,KMP,2,240.0608650000322,3293651,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Boyer-Moore,3,91.76615599994875,283539,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,KMP,3,252.14087300014398,3293651,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_1,"
+his captain.
+
+“Now then",24,3227614,Naive,3,313.93353199996454,3298396,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Boyer-Moore,1,85.39981300009458,272121,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,KMP,1,243.7025619999531,3293653,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Naive,1,324.83898800001043,3295238,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Boyer-Moore,2,88.06948599999487,272121,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Naive,2,314.0136629999688,3295238,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,KMP,2,246.67693300011706,3293653,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Boyer-Moore,3,91.10953000003974,272121,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,Naive,3,294.54814800010354,3295238,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_2,"
+ignorance, or evil inte",24,3227614,KMP,3,241.9868099998439,3293653,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Naive,1,325.318181999819,3349834,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,KMP,1,256.75258100000065,3343894,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Boyer-Moore,1,84.53448800014485,273819,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,KMP,2,256.85160599982737,3343894,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Naive,2,291.5977910001857,3349834,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Boyer-Moore,2,87.37261500004934,273819,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Naive,3,296.16727100005846,3349834,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,Boyer-Moore,3,89.30163599984553,273819,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_3,do you belong to?” he as,24,3227614,KMP,3,454.0407909998976,3343894,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Boyer-Moore,1,130.79884299986588,251960,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,KMP,1,304.5988890000899,3415914,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Naive,1,319.42759699995804,3450826,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Boyer-Moore,2,82.32021399999212,251960,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,KMP,2,243.89427100004468,3415914,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Naive,2,331.09665799997856,3450826,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,KMP,3,246.78240100001858,3415914,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Naive,3,331.8403569999191,3450826,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_4,"one another and neighed,",24,3227614,Boyer-Moore,3,84.31890499991823,251960,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,KMP,1,245.0135300000511,3373005,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Boyer-Moore,1,106.94867500001237,278844,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Naive,1,328.04021500010094,3402513,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Boyer-Moore,2,82.4305200001163,278844,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Naive,2,294.89101900003334,3402513,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,KMP,2,256.9644159998461,3373005,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Naive,3,302.7373739998893,3402513,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,KMP,3,259.719799000095,3373005,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_24_pattern_5,"r thousand. Oh yes, let ",24,3227614,Boyer-Moore,3,83.31639500011079,278844,1,,,,,,,,,1,24,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,KMP,1,255.66895899987685,3423769,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Boyer-Moore,1,59.21361499986233,186538,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Naive,1,300.42331300001024,3442169,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Naive,2,323.87829699996473,3442169,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Boyer-Moore,2,58.30763400012984,186538,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,KMP,2,275.1466249999339,3423769,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Boyer-Moore,3,59.72437800005537,186538,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,Naive,3,335.86624999998094,3442169,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_1,"ars, told them to follow him, and trotted downhi",48,3227614,KMP,3,248.97131500006253,3423769,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,KMP,1,266.74158600008013,3423767,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Boyer-Moore,1,52.23203400009879,163202,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Naive,1,331.2671460000729,3428819,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Boyer-Moore,2,52.783924000095794,163202,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,KMP,2,266.3460880000912,3423767,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Naive,2,333.682976000091,3428819,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,KMP,3,289.3099610000718,3423767,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Boyer-Moore,3,51.742611000008765,163202,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_2,"avior of Russia.
+
+There is no one in Russian lit",48,3227614,Naive,3,347.31458000010207,3428819,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Naive,1,285.47536299993226,3352183,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Boyer-Moore,1,63.23140499989677,195631,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,KMP,1,248.75693699982548,3343893,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,KMP,2,239.33861700015768,3343893,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Naive,2,291.5888239999731,3352183,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Boyer-Moore,2,65.8765420000691,195631,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,KMP,3,277.7503849999903,3343893,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Boyer-Moore,3,71.31438200008233,195631,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_3,"d, took him, as a regimental commander, close up",48,3227614,Naive,3,302.4733009999636,3352183,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Boyer-Moore,1,58.58688500006792,171958,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Naive,1,453.7071760000799,3462451,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,KMP,1,246.84393600000476,3408189,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Naive,2,321.7878319999272,3462451,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,KMP,2,235.0124339998274,3408189,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Boyer-Moore,2,56.77899100010109,171958,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Boyer-Moore,3,56.811572000015076,171958,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,KMP,3,248.96926299993538,3408189,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_4,"n the old man drew near.
+
+“That’s it. Come on!..",48,3227614,Naive,3,337.2742190001645,3462451,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Boyer-Moore,1,65.43922500009103,216152,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Naive,1,304.05538499985596,3445537,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,KMP,1,254.10203399997044,3416082,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Boyer-Moore,2,63.711530999853494,216152,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Naive,2,293.17035700000815,3445537,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,KMP,2,271.96976499999437,3416082,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Naive,3,327.8210849998686,3445537,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,KMP,3,251.85510899996189,3416082,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_48_pattern_5,ount’s customary carelessness nothing was ready ,48,3227614,Boyer-Moore,3,68.97698899979332,216152,1,,,,,,,,,1,48,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,KMP,1,312.51548600016577,3744775,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Boyer-Moore,1,38.83892500016373,126765,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Naive,1,336.2024079999628,3804721,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Naive,2,334.5055110000885,3804721,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Boyer-Moore,2,38.5414889999538,126765,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,KMP,2,275.5558490000567,3744775,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Boyer-Moore,3,41.25569500001802,126765,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,KMP,3,309.9551860000247,3744775,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_1," authority and power.
+
+“To attain this end we must secure a preponderance of virtue over vice
+an",96,3227614,Naive,3,357.9161780000959,3804721,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Naive,1,365.1878509999733,3806375,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,KMP,1,257.6042509999752,3743269,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Boyer-Moore,1,38.534414999958244,134818,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,KMP,2,289.21074599998065,3743269,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Naive,2,340.9484290000364,3806375,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Boyer-Moore,2,38.60201199995572,134818,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Boyer-Moore,3,38.49776800007021,134818,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,KMP,3,267.31944400012253,3743269,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_2," of hidden fire growing more and
+more intense glowed in the faces of these men.
+
+Pierre did not ",96,3227614,Naive,3,337.79628299998876,3806375,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,KMP,1,253.98799900017366,3416078,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Naive,1,333.80385100008425,3434086,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Boyer-Moore,1,45.327635999910854,149527,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Naive,2,341.04970600014894,3434086,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Boyer-Moore,2,44.913013000041246,149527,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,KMP,2,291.72970800004805,3416078,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,KMP,3,245.71679500013488,3416078,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Naive,3,292.2631219998948,3434086,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_3,"of
+all, addressing Natásha directly.
+
+“Uncle” dismounted at the porch of his little wooden house",96,3227614,Boyer-Moore,3,51.78830599993489,149527,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,KMP,1,252.18158899997434,3416078,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Boyer-Moore,1,36.84545400005845,117336,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Naive,1,303.0376049998722,3432265,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Naive,2,490.67244399998344,3432265,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,KMP,2,261.7597379999097,3416078,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Boyer-Moore,2,37.023496000074374,117336,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Boyer-Moore,3,37.00884899990342,117336,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,KMP,3,262.2412059999988,3416078,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_4,"oment,” thought Rostóv. “If only I were
+to hand the letter direct to him and tell him all... cou",96,3227614,Naive,3,303.8729049999347,3432265,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Naive,1,305.1592030001302,3563761,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,KMP,1,240.88930299990352,3447185,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Boyer-Moore,1,45.675745000153256,162197,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,KMP,2,268.78040099995815,3447185,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Naive,2,346.6800639998837,3563761,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Boyer-Moore,2,45.084161999966454,162197,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Naive,3,306.579807999924,3563761,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,KMP,3,247.9251929999009,3447185,1,,,,,,,,,1,96,,,,,,,,,,,,,,
+2,length_96_pattern_5,"their skirts plums they had plucked from
+the trees there, came upon Prince Andrew. On seeing the",96,3227614,Boyer-Moore,3,45.03235499987568,162197,1,,,,,,,,,1,96,,,,,,,,,,,,,,
